@@ -1,0 +1,24 @@
+{
+  "fragments": {
+    "Understanding treasuries": "treasuries",
+    "Designing a Web3 treasury": "web3-treasuries",
+    "🔗 Related topics": "links"
+  },
+  "images": {
+    "misaligned-incentives.png": {
+      "width": 200,
+      "left": true
+    },
+    "partially-aligned-incentives.png": {
+      "width": 200,
+      "left": true
+    },
+    "fully-aligned-incentives.png": {
+      "width": 200,
+      "left": true
+    }
+  },
+  "cards": [
+    "https://funding.web3treasuries.org/process/disbursement-operating-process"
+  ]
+}

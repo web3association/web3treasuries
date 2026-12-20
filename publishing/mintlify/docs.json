@@ -1,0 +1,37 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Treasuries",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#24659A",
+    "light": "#24659A",
+    "dark": "#24659A"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {},
+  "navbar": {
+    "links": [
+      {
+        "label": "Web3 Association",
+        "href": "https://web3association.io"
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/related-resources/funding",
+      "destination": "/related-topics/funding"
+    },
+    {
+      "source": "/related-resources/governance",
+      "destination": "/related-topics/governance"
+    },
+    {
+      "source": "/related-resources/income",
+      "destination": "/related-topics/income"
+    }
+  ]
+}
